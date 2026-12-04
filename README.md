@@ -4,9 +4,9 @@ Lightweight pos backend for various crypto.
 
 Technology:
 
-Monero: Monero-ts
+Monero: monero-ts
 
-Ethereum: View.js
+Ethereum: viem.js
 
 Usage:
 
